@@ -16,6 +16,7 @@
 | [0338-counting-bits](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 ## Memoization
 |  |
 | ------- |
@@ -30,6 +31,7 @@
 | [0455-assign-cookies](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0605-can-place-flowers) |
+| [0746-min-cost-climbing-stairs](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 ## Bit Manipulation
 |  |
 | ------- |
