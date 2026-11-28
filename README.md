@@ -63,6 +63,7 @@
 | [0409-longest-palindrome](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0942-di-string-match) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Hash Table
 |  |
 | ------- |
@@ -81,6 +82,7 @@
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Sorting
 |  |
 | ------- |
@@ -101,6 +103,7 @@
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0561-array-partition) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Polygons
 |  |
 | ------- |
