@@ -6,6 +6,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0509-fibonacci-number) |
+| [0976-largest-perimeter-triangle](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -34,6 +35,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0942-di-string-match) |
+| [0976-largest-perimeter-triangle](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -66,15 +68,18 @@
 | [0680-valid-palindrome-ii](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0942-di-string-match) |
+| [0976-largest-perimeter-triangle](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 ## Sorting
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0561-array-partition) |
+| [0976-largest-perimeter-triangle](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 ## Quicksort
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0455-assign-cookies) |
+| [0976-largest-perimeter-triangle](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 ## Recursion
 |  |
 | ------- |
@@ -83,4 +88,8 @@
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0561-array-partition) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
