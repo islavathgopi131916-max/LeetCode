@@ -7,6 +7,7 @@
 | [0070-climbing-stairs](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0509-fibonacci-number) |
 | [0976-largest-perimeter-triangle](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0976-largest-perimeter-triangle) |
+| [1025-divisor-game](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1025-divisor-game) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -18,6 +19,7 @@
 | [0392-is-subsequence](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
+| [1025-divisor-game](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1025-divisor-game) |
 ## Memoization
 |  |
 | ------- |
@@ -97,4 +99,16 @@
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0976-largest-perimeter-triangle) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
