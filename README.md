@@ -10,6 +10,7 @@
 | [1025-divisor-game](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1323-maximum-69-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1323-maximum-69-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -83,6 +84,7 @@
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1323-maximum-69-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1323-maximum-69-number) |
 ## Sorting
 |  |
 | ------- |
