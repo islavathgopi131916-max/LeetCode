@@ -29,6 +29,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0455-assign-cookies](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0561-array-partition) |
+| [0605-can-place-flowers](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0605-can-place-flowers) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -53,6 +54,7 @@
 | [0409-longest-palindrome](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0561-array-partition) |
+| [0605-can-place-flowers](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0605-can-place-flowers) |
 ## Sorting
 |  |
 | ------- |
