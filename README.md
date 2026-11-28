@@ -8,6 +8,7 @@
 | [0509-fibonacci-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0509-fibonacci-number) |
 | [0976-largest-perimeter-triangle](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1025-divisor-game](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1025-divisor-game) |
+| [1137-n-th-tribonacci-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -20,11 +21,13 @@
 | [0509-fibonacci-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1025-divisor-game](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1025-divisor-game) |
+| [1137-n-th-tribonacci-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 ## Array
 |  |
 | ------- |
