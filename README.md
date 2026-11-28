@@ -37,6 +37,7 @@
 | [0942-di-string-match](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -71,6 +72,7 @@
 | [0942-di-string-match](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 ## Sorting
 |  |
 | ------- |
