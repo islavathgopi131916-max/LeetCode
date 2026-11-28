@@ -24,6 +24,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1025-divisor-game](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1137-n-th-tribonacci-number) |
+| [1668-maximum-repeating-substring](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1668-maximum-repeating-substring) |
 ## Memoization
 |  |
 | ------- |
@@ -66,6 +67,7 @@
 | [0680-valid-palindrome-ii](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0942-di-string-match) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1668-maximum-repeating-substring](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1668-maximum-repeating-substring) |
 ## Hash Table
 |  |
 | ------- |
@@ -125,4 +127,8 @@
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1025-divisor-game) |
+## String Matching
+|  |
+| ------- |
+| [1668-maximum-repeating-substring](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1668-maximum-repeating-substring) |
 <!---LeetCode Topics End-->
