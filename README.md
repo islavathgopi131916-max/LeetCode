@@ -33,6 +33,7 @@
 | [0605-can-place-flowers](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0605-can-place-flowers) |
 | [0746-min-cost-climbing-stairs](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0860-lemonade-change) |
+| [0942-di-string-match](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0942-di-string-match) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -43,12 +44,14 @@
 | [0392-is-subsequence](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0680-valid-palindrome-ii) |
+| [0942-di-string-match](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0942-di-string-match) |
 ## String
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0680-valid-palindrome-ii) |
+| [0942-di-string-match](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0942-di-string-match) |
 ## Hash Table
 |  |
 | ------- |
@@ -62,6 +65,7 @@
 | [0605-can-place-flowers](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0860-lemonade-change) |
+| [0942-di-string-match](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0942-di-string-match) |
 ## Sorting
 |  |
 | ------- |
