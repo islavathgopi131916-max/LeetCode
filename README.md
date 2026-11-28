@@ -46,6 +46,7 @@
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1403-minimum-subsequence-in-non-increasing-order](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -85,6 +86,7 @@
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1323-maximum-69-number](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1323-maximum-69-number) |
+| [1403-minimum-subsequence-in-non-increasing-order](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 ## Sorting
 |  |
 | ------- |
@@ -92,6 +94,7 @@
 | [0561-array-partition](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0561-array-partition) |
 | [0976-largest-perimeter-triangle](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1403-minimum-subsequence-in-non-increasing-order](https://github.com/islavathgopi131916-max/LeetCode/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 ## Quicksort
 |  |
 | ------- |
