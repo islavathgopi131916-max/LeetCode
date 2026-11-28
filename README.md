@@ -13,6 +13,7 @@
 | [0119-pascals-triangle-ii](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0338-counting-bits](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0338-counting-bits) |
+| [0392-is-subsequence](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0392-is-subsequence) |
 ## Memoization
 |  |
 | ------- |
@@ -27,4 +28,12 @@
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0338-counting-bits) |
+## Two Pointers
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0392-is-subsequence) |
+## String
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/islavathgopi131916-max/LeetCode/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
